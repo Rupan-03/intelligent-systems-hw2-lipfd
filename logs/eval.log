@@ -1,0 +1,134 @@
+/content/LipFD/models/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import packaging
+images: 3406 subset: 1000 composite image shape: (1000, 2500, 3)
+self-check passed: preprocessing identical to the authors' code
+  0%|                                               | 0.00/890M [00:00<?, ?iB/s]  3%|█                                      | 24.8M/890M [00:00<00:03, 260MiB/s]  6%|██▏                                    | 49.6M/890M [00:00<00:03, 259MiB/s]  8%|███▎                                   | 74.3M/890M [00:00<00:03, 246MiB/s] 11%|████▎                                  | 97.9M/890M [00:00<00:03, 246MiB/s] 14%|█████▎                                 | 121M/890M [00:01<00:16, 49.1MiB/s] 16%|██████▎                                | 145M/890M [00:01<00:11, 67.1MiB/s] 19%|███████▍                               | 169M/890M [00:01<00:08, 88.3MiB/s] 21%|████████▍                               | 189M/890M [00:01<00:07, 105MiB/s] 24%|█████████▋                              | 215M/890M [00:02<00:05, 133MiB/s] 27%|██████████▋                             | 239M/890M [00:02<00:04, 155MiB/s] 29%|███████████▊                            | 261M/890M [00:02<00:03, 173MiB/s] 32%|████████████▊                           | 284M/890M [00:02<00:03, 189MiB/s] 35%|██████████████                          | 313M/890M [00:02<00:02, 216MiB/s] 38%|███████████████▏                        | 338M/890M [00:02<00:02, 230MiB/s] 41%|████████████████▎                       | 363M/890M [00:02<00:02, 236MiB/s] 44%|█████████████████▍                      | 388M/890M [00:02<00:02, 230MiB/s] 46%|██████████████████▍                     | 411M/890M [00:02<00:02, 220MiB/s] 49%|███████████████████▍                    | 433M/890M [00:03<00:02, 219MiB/s] 51%|████████████████████▍                   | 455M/890M [00:03<00:02, 217MiB/s] 53%|█████████████████████▍                  | 476M/890M [00:03<00:01, 219MiB/s] 56%|██████████████████████▎                 | 497M/890M [00:03<00:01, 216MiB/s] 58%|███████████████████████▎                | 519M/890M [00:03<00:01, 220MiB/s] 61%|████████████████████████▎               | 541M/890M [00:03<00:01, 224MiB/s] 64%|█████████████████████████▌              | 567M/890M [00:03<00:01, 237MiB/s] 66%|██████████████████████████▌             | 590M/890M [00:03<00:01, 237MiB/s] 69%|███████████████████████████▌            | 613M/890M [00:03<00:01, 234MiB/s] 72%|████████████████████████████▌           | 636M/890M [00:03<00:01, 238MiB/s] 74%|█████████████████████████████▋          | 659M/890M [00:04<00:01, 224MiB/s] 76%|██████████████████████████████▌         | 680M/890M [00:04<00:00, 222MiB/s] 79%|██████████████████████████████▊        | 702M/890M [00:05<00:03, 57.3MiB/s] 81%|███████████████████████████████▌       | 719M/890M [00:05<00:02, 68.9MiB/s] 83%|████████████████████████████████▍      | 739M/890M [00:05<00:01, 86.5MiB/s] 86%|██████████████████████████████████▍     | 766M/890M [00:05<00:01, 114MiB/s] 88%|███████████████████████████████████▎    | 786M/890M [00:05<00:00, 131MiB/s] 91%|████████████████████████████████████▎   | 808M/890M [00:05<00:00, 151MiB/s] 93%|█████████████████████████████████████▎  | 829M/890M [00:05<00:00, 166MiB/s] 96%|██████████████████████████████████████▎ | 853M/890M [00:05<00:00, 185MiB/s] 99%|███████████████████████████████████████▍| 878M/890M [00:06<00:00, 205MiB/s]100%|████████████████████████████████████████| 890M/890M [00:06<00:00, 153MiB/s]
+/usr/local/lib/python3.13/dist-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+model loaded
+[baseline] 16/3406 images, 1.6/s, about 36.1 min left, accuracy so far 81.2%
+[baseline] 336/3406 images, 5.7/s, about 9.0 min left, accuracy so far 92.0%
+[baseline] 656/3406 images, 5.9/s, about 7.8 min left, accuracy so far 94.5%
+[baseline] 976/3406 images, 5.9/s, about 6.8 min left, accuracy so far 95.5%
+[baseline] 1296/3406 images, 5.9/s, about 5.9 min left, accuracy so far 96.2%
+[baseline] 1616/3406 images, 6.0/s, about 5.0 min left, accuracy so far 95.4%
+[baseline] 1936/3406 images, 5.9/s, about 4.1 min left, accuracy so far 95.4%
+[baseline] 2256/3406 images, 5.9/s, about 3.2 min left, accuracy so far 95.4%
+[baseline] 2576/3406 images, 5.9/s, about 2.3 min left, accuracy so far 95.5%
+[baseline] 2896/3406 images, 5.9/s, about 1.4 min left, accuracy so far 95.1%
+[baseline] 3216/3406 images, 6.0/s, about 0.5 min left, accuracy so far 95.4%
+[baseline] 3406/3406 images, 6.0/s, about 0.0 min left, accuracy so far 95.3%
+[baseline] DONE accuracy 95.30% in 9.5 min -> /content/drive/MyDrive/lipfd/results/scores_baseline.csv
+[cropfix] 16/3406 images, 2.1/s, about 26.8 min left, accuracy so far 81.2%
+[cropfix] 336/3406 images, 5.4/s, about 9.5 min left, accuracy so far 92.0%
+[cropfix] 656/3406 images, 5.6/s, about 8.2 min left, accuracy so far 94.8%
+[cropfix] 976/3406 images, 5.7/s, about 7.1 min left, accuracy so far 96.3%
+[cropfix] 1296/3406 images, 5.8/s, about 6.1 min left, accuracy so far 96.8%
+[cropfix] 1616/3406 images, 5.8/s, about 5.1 min left, accuracy so far 96.1%
+[cropfix] 1936/3406 images, 5.8/s, about 4.2 min left, accuracy so far 95.8%
+[cropfix] 2256/3406 images, 5.9/s, about 3.3 min left, accuracy so far 96.0%
+[cropfix] 2576/3406 images, 5.9/s, about 2.4 min left, accuracy so far 96.1%
+[cropfix] 2896/3406 images, 5.9/s, about 1.4 min left, accuracy so far 95.6%
+[cropfix] 3216/3406 images, 5.9/s, about 0.5 min left, accuracy so far 95.9%
+[cropfix] 3406/3406 images, 5.9/s, about 0.0 min left, accuracy so far 95.8%
+[cropfix] DONE accuracy 95.83% in 9.6 min -> /content/drive/MyDrive/lipfd/results/scores_cropfix.csv
+[audio_swap] 16/3406 images, 1.6/s, about 34.8 min left, accuracy so far 81.2%
+[audio_swap] 336/3406 images, 4.1/s, about 12.5 min left, accuracy so far 90.8%
+[audio_swap] 656/3406 images, 4.4/s, about 10.5 min left, accuracy so far 93.6%
+[audio_swap] 976/3406 images, 4.4/s, about 9.2 min left, accuracy so far 94.6%
+[audio_swap] 1296/3406 images, 4.4/s, about 8.0 min left, accuracy so far 95.4%
+[audio_swap] 1616/3406 images, 4.4/s, about 6.8 min left, accuracy so far 94.6%
+[audio_swap] 1936/3406 images, 4.4/s, about 5.5 min left, accuracy so far 93.9%
+[audio_swap] 2256/3406 images, 4.4/s, about 4.3 min left, accuracy so far 94.1%
+[audio_swap] 2576/3406 images, 4.4/s, about 3.1 min left, accuracy so far 94.1%
+[audio_swap] 2896/3406 images, 4.4/s, about 1.9 min left, accuracy so far 93.3%
+[audio_swap] 3216/3406 images, 4.4/s, about 0.7 min left, accuracy so far 93.7%
+[audio_swap] 3406/3406 images, 4.4/s, about 0.0 min left, accuracy so far 93.4%
+[audio_swap] DONE accuracy 93.39% in 12.9 min -> /content/drive/MyDrive/lipfd/results/scores_audio_swap.csv
+[audio_blank] 16/3406 images, 1.9/s, about 29.2 min left, accuracy so far 75.0%
+[audio_blank] 336/3406 images, 5.3/s, about 9.6 min left, accuracy so far 88.7%
+[audio_blank] 656/3406 images, 5.5/s, about 8.3 min left, accuracy so far 91.8%
+[audio_blank] 976/3406 images, 5.7/s, about 7.1 min left, accuracy so far 92.6%
+[audio_blank] 1296/3406 images, 5.8/s, about 6.1 min left, accuracy so far 93.2%
+[audio_blank] 1616/3406 images, 5.8/s, about 5.1 min left, accuracy so far 92.0%
+[audio_blank] 1936/3406 images, 5.8/s, about 4.2 min left, accuracy so far 92.5%
+[audio_blank] 2256/3406 images, 5.7/s, about 3.3 min left, accuracy so far 93.1%
+[audio_blank] 2576/3406 images, 5.7/s, about 2.4 min left, accuracy so far 93.7%
+[audio_blank] 2896/3406 images, 5.7/s, about 1.5 min left, accuracy so far 93.8%
+[audio_blank] 3216/3406 images, 5.7/s, about 0.6 min left, accuracy so far 94.3%
+[audio_blank] 3406/3406 images, 5.8/s, about 0.0 min left, accuracy so far 94.5%
+[audio_blank] DONE accuracy 94.48% in 9.9 min -> /content/drive/MyDrive/lipfd/results/scores_audio_blank.csv
+[audio_shift] 16/3406 images, 1.8/s, about 30.8 min left, accuracy so far 81.2%
+[audio_shift] 336/3406 images, 5.2/s, about 9.9 min left, accuracy so far 92.0%
+[audio_shift] 656/3406 images, 5.6/s, about 8.3 min left, accuracy so far 94.5%
+[audio_shift] 976/3406 images, 5.6/s, about 7.2 min left, accuracy so far 95.5%
+[audio_shift] 1296/3406 images, 5.7/s, about 6.2 min left, accuracy so far 96.3%
+[audio_shift] 1616/3406 images, 5.7/s, about 5.2 min left, accuracy so far 95.4%
+[audio_shift] 1936/3406 images, 5.7/s, about 4.3 min left, accuracy so far 95.3%
+[audio_shift] 2256/3406 images, 5.8/s, about 3.3 min left, accuracy so far 95.4%
+[audio_shift] 2576/3406 images, 5.8/s, about 2.4 min left, accuracy so far 95.5%
+[audio_shift] 2896/3406 images, 5.8/s, about 1.5 min left, accuracy so far 95.1%
+[audio_shift] 3216/3406 images, 5.8/s, about 0.5 min left, accuracy so far 95.5%
+[audio_shift] 3406/3406 images, 5.8/s, about 0.0 min left, accuracy so far 95.4%
+[audio_shift] DONE accuracy 95.36% in 9.8 min -> /content/drive/MyDrive/lipfd/results/scores_audio_shift.csv
+[blur_7] 16/1000 images, 2.3/s, about 7.1 min left, accuracy so far 31.2%
+[blur_7] 336/1000 images, 5.4/s, about 2.1 min left, accuracy so far 85.4%
+[blur_7] 656/1000 images, 5.7/s, about 1.0 min left, accuracy so far 88.9%
+[blur_7] 976/1000 images, 5.7/s, about 0.1 min left, accuracy so far 92.2%
+[blur_7] 1000/1000 images, 5.7/s, about 0.0 min left, accuracy so far 92.4%
+[blur_7] DONE accuracy 92.40% in 2.9 min -> /content/drive/MyDrive/lipfd/results/scores_blur_7.csv
+[blur_13] 16/1000 images, 1.7/s, about 9.4 min left, accuracy so far 6.2%
+[blur_13] 336/1000 images, 5.2/s, about 2.1 min left, accuracy so far 56.8%
+[blur_13] 656/1000 images, 5.5/s, about 1.0 min left, accuracy so far 68.0%
+[blur_13] 976/1000 images, 5.6/s, about 0.1 min left, accuracy so far 78.5%
+[blur_13] 1000/1000 images, 5.6/s, about 0.0 min left, accuracy so far 79.0%
+[blur_13] DONE accuracy 79.00% in 3.0 min -> /content/drive/MyDrive/lipfd/results/scores_blur_13.csv
+[blur_21] 16/1000 images, 1.8/s, about 8.9 min left, accuracy so far 6.2%
+[blur_21] 336/1000 images, 5.2/s, about 2.1 min left, accuracy so far 24.7%
+[blur_21] 656/1000 images, 5.4/s, about 1.1 min left, accuracy so far 42.1%
+[blur_21] 976/1000 images, 5.5/s, about 0.1 min left, accuracy so far 61.0%
+[blur_21] 1000/1000 images, 5.5/s, about 0.0 min left, accuracy so far 61.9%
+[blur_21] DONE accuracy 61.90% in 3.0 min -> /content/drive/MyDrive/lipfd/results/scores_blur_21.csv
+[noise_0.001] 16/1000 images, 1.6/s, about 10.3 min left, accuracy so far 37.5%
+[noise_0.001] 336/1000 images, 4.0/s, about 2.8 min left, accuracy so far 95.8%
+[noise_0.001] 656/1000 images, 4.1/s, about 1.4 min left, accuracy so far 93.9%
+[noise_0.001] 976/1000 images, 4.2/s, about 0.1 min left, accuracy so far 91.9%
+[noise_0.001] 1000/1000 images, 4.2/s, about 0.0 min left, accuracy so far 91.8%
+[noise_0.001] DONE accuracy 91.80% in 4.0 min -> /content/drive/MyDrive/lipfd/results/scores_noise_0.001.csv
+[noise_0.005] 16/1000 images, 1.6/s, about 10.6 min left, accuracy so far 81.2%
+[noise_0.005] 336/1000 images, 3.9/s, about 2.8 min left, accuracy so far 99.1%
+[noise_0.005] 656/1000 images, 4.1/s, about 1.4 min left, accuracy so far 86.4%
+[noise_0.005] 976/1000 images, 4.2/s, about 0.1 min left, accuracy so far 74.9%
+[noise_0.005] 1000/1000 images, 4.2/s, about 0.0 min left, accuracy so far 74.6%
+[noise_0.005] DONE accuracy 74.60% in 4.0 min -> /content/drive/MyDrive/lipfd/results/scores_noise_0.005.csv
+[noise_0.05] 16/1000 images, 1.6/s, about 10.0 min left, accuracy so far 87.5%
+[noise_0.05] 336/1000 images, 4.1/s, about 2.7 min left, accuracy so far 91.4%
+[noise_0.05] 656/1000 images, 4.2/s, about 1.4 min left, accuracy so far 74.7%
+[noise_0.05] 976/1000 images, 4.3/s, about 0.1 min left, accuracy so far 52.7%
+[noise_0.05] 1000/1000 images, 4.3/s, about 0.0 min left, accuracy so far 51.9%
+[noise_0.05] DONE accuracy 51.90% in 3.9 min -> /content/drive/MyDrive/lipfd/results/scores_noise_0.05.csv
+[pixel_2] 16/1000 images, 2.4/s, about 6.8 min left, accuracy so far 37.5%
+[pixel_2] 336/1000 images, 5.7/s, about 1.9 min left, accuracy so far 93.8%
+[pixel_2] 656/1000 images, 6.0/s, about 1.0 min left, accuracy so far 94.1%
+[pixel_2] 976/1000 images, 6.1/s, about 0.1 min left, accuracy so far 95.0%
+[pixel_2] 1000/1000 images, 6.1/s, about 0.0 min left, accuracy so far 95.0%
+[pixel_2] DONE accuracy 95.00% in 2.7 min -> /content/drive/MyDrive/lipfd/results/scores_pixel_2.csv
+[pixel_4] 16/1000 images, 2.6/s, about 6.4 min left, accuracy so far 37.5%
+[pixel_4] 336/1000 images, 5.6/s, about 2.0 min left, accuracy so far 92.0%
+[pixel_4] 656/1000 images, 6.0/s, about 1.0 min left, accuracy so far 93.1%
+[pixel_4] 976/1000 images, 6.0/s, about 0.1 min left, accuracy so far 94.8%
+[pixel_4] 1000/1000 images, 6.1/s, about 0.0 min left, accuracy so far 94.9%
+[pixel_4] DONE accuracy 94.90% in 2.8 min -> /content/drive/MyDrive/lipfd/results/scores_pixel_4.csv
+[pixel_6] 16/1000 images, 2.4/s, about 6.8 min left, accuracy so far 50.0%
+[pixel_6] 336/1000 images, 5.6/s, about 2.0 min left, accuracy so far 96.7%
+[pixel_6] 656/1000 images, 5.9/s, about 1.0 min left, accuracy so far 94.1%
+[pixel_6] 976/1000 images, 5.9/s, about 0.1 min left, accuracy so far 92.5%
+[pixel_6] 1000/1000 images, 6.0/s, about 0.0 min left, accuracy so far 92.6%
+[pixel_6] DONE accuracy 92.60% in 2.8 min -> /content/drive/MyDrive/lipfd/results/scores_pixel_6.csv
+[normfix] 16/1000 images, 1.7/s, about 9.7 min left, accuracy so far 100.0%
+[normfix] 336/1000 images, 4.8/s, about 2.3 min left, accuracy so far 100.0%
+[normfix] 656/1000 images, 4.9/s, about 1.2 min left, accuracy so far 77.9%
+[normfix] 976/1000 images, 5.0/s, about 0.1 min left, accuracy so far 52.4%
+[normfix] 1000/1000 images, 5.1/s, about 0.0 min left, accuracy so far 51.1%
+[normfix] DONE accuracy 51.10% in 3.3 min -> /content/drive/MyDrive/lipfd/results/scores_normfix.csv
+ALL DONE

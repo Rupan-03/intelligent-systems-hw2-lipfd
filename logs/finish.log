@@ -1,0 +1,26 @@
+experiments finished
+downloaded baseline
+downloaded cropfix
+downloaded audio_swap
+downloaded audio_blank
+downloaded audio_shift
+downloaded blur_7
+downloaded blur_13
+downloaded blur_21
+downloaded noise_0.001
+downloaded noise_0.005
+downloaded noise_0.05
+downloaded pixel_2
+downloaded pixel_4
+downloaded pixel_6
+downloaded normfix
+saved to Drive: scripts/setup_colab.py
+saved to Drive: scripts/lipfd_eval.py
+saved to Drive: code/validate.py
+saved to Drive: CHANGELOG_FIXES.md
+[colab] Stopping session 'lipfd'...
+[colab] Session terminated.
+[colab] No active sessions found on server.
+Current balance: 197.16 compute units
+Usage rate: 0.00/hr
+Active assignments: 0

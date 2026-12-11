@@ -1,0 +1,39 @@
+[colab] Parsing notebook 'LipFD_colab.ipynb'...
+[colab] Executing cell 1/9 - cell01...
+name, memory.total [MiB]
+Tesla T4, 15360 MiB
+[colab] Executing cell 2/9 - cell02...
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Results folder: /content/drive/MyDrive/lipfd/results
+[colab] Executing cell 3/9 - cell03...
+[colab] Executing cell 4/9 - cell04...
+checkpoint exists: True | size MB: 1805
+real: 1719 | fake: 1687 | total: 3406 (expected 3406)
+[colab] Executing cell 5/9 - cell05...
+validate_orig.py written
+[colab] Executing cell 6/9 - cell06...
+Overwriting /content/LipFD/validate.py
+[colab] Executing cell 7/9 - cell07...
+--- /content/LipFD/validate_orig.py	2026-12-11 00:09:04.576198354 +0000
++++ /content/LipFD/validate.py	2026-12-11 00:09:04.821218646 +0000
+@@ -20,12 +20,14 @@
+             y_pred.extend(model(crops_tens, features)[0].sigmoid().flatten().tolist())
+             y_true.extend(label.flatten().tolist())
+     y_true = np.array(y_true)
+-    y_pred = np.where(np.array(y_pred) >= 0.5, 1, 0)
++    y_score = np.array(y_pred)  # FIX #5: keep the sigmoid scores for AP
++    y_pred = np.where(y_score >= 0.5, 1, 0)
+ 
+-    # Get AP
+-    ap = average_precision_score(y_true, y_pred)
+-    cm = confusion_matrix(y_true, y_pred)
+-    tp, fn, fp, tn = cm.ravel()
++    # FIX #5: AP is computed on the scores, not on the 0/1 predictions
++    ap = average_precision_score(y_true, y_score)
++    # FIX #4: sklearn returns [[tn, fp], [fn, tp]] for labels [0, 1]
++    cm = confusion_matrix(y_true, y_pred, labels=[0, 1])
++    tn, fp, fn, tp = cm.ravel()
+     fnr = fn / (fn + tp)
+     fpr = fp / (fp + tn)
+     acc = accuracy_score(y_true, y_pred)
+[colab] Executing cell 8/9 - cell08...

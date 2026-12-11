@@ -1,0 +1,13 @@
+$ pip install -q gdown ftfy regex setuptools<81
+$ git clone -q https://github.com/AaronComo/LipFD /content/LipFD
+$ git -C /content/LipFD checkout -q 3ed140a
+$ gdown -q 1NPAcx0QS8N9v_9qUr-51jBaL9kGDT-cp -O /content/ckpt.pth
+saving a copy to Drive: ckpt.pth
+$ gdown -q 1gZjzps5_rbr6CeBqBke8l2Gs8xXx_Ctb -O /content/val.tar.xz
+saving a copy to Drive: val.tar.xz
+extracting validation set (a few minutes)
+$ tar -xJf /content/val.tar.xz -C /content/LipFD/datasets
+real: 1719 fake: 1687
+$ nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
+$ python -c import torch, torchvision, sklearn, cv2, numpy, sys; print("python", sys.version.split()[0], "torch", torch.__version__, "torchvision", torchvision.__version__, "sklearn", sklearn.__version__, "opencv", cv2.__version__, "numpy", numpy.__version__)
+SETUP DONE

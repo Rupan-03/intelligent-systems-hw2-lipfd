@@ -1,0 +1,19 @@
+[colab] Parsing notebook 'LipFD_colab.ipynb'...
+/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+[colab] Executing cell 1/9 - b38c698f...
+name, memory.total [MiB]
+Tesla T4, 15360 MiB
+[colab] Executing cell 2/9 - 75bc8bf4...
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Results folder: /content/drive/MyDrive/lipfd/results
+[colab] Executing cell 3/9 - 2f7e79e8...
+[colab] Executing cell 4/9 - 16baa41b...
+checkpoint exists: True | size MB: 1805
+real: 0 | fake: 0 | total: 0 (expected 3406)
+[0;31m---------------------------------------------------------------------------[0m[0;31mAssertionError[0m                            Traceback (most recent call last)[0;32m/tmp/ipykernel_11644/38482021.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     24[0m [0mprint[0m[0;34m([0m[0;34m'real:'[0m[0;34m,[0m [0mlen[0m[0;34m([0m[0mreal[0m[0;34m)[0m[0;34m,[0m [0;34m'| fake:'[0m[0;34m,[0m [0mlen[0m[0;34m([0m[0mfake[0m[0;34m)[0m[0;34m,[0m [0;34m'| total:'[0m[0;34m,[0m [0mlen[0m[0;34m([0m[0mreal[0m[0;34m)[0m [0;34m+[0m [0mlen[0m[0;34m([0m[0mfake[0m[0;34m)[0m[0;34m,[0m [0;34m'(expected 3406)'[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     25[0m [0;32massert[0m [0mos[0m[0;34m.[0m[0mpath[0m[0;34m.[0m[0mexists[0m[0;34m([0m[0mckpt[0m[0;34m)[0m[0;34m,[0m [0;34m'checkpoint missing: download it first'[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 26[0;31m [0;32massert[0m [0mlen[0m[0;34m([0m[0mreal[0m[0;34m)[0m [0;34m+[0m [0mlen[0m[0;34m([0m[0mfake[0m[0;34m)[0m [0;34m==[0m [0;36m3406[0m[0;34m,[0m [0;34m'dataset count differs from the brief'[0m[0;34m[0m[0;34m[0m[0m
+[0m[0;31mAssertionError[0m: dataset count differs from the brief
+[colab] Saving notebook with outputs to 'LipFD_colab_output.ipynb'...

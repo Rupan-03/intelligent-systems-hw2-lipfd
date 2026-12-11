@@ -1,0 +1,9 @@
+condition,videos,n,flagged_fake_pct,decision_flipped_pct,mean_abs_score_change
+baseline,real,1719,4.6,0.0,0.0
+baseline,fake,1687,95.2,0.0,0.0
+audio_swap,real,1719,5.64,1.4,0.0184
+audio_swap,fake,1687,92.41,3.97,0.044
+audio_blank,real,1719,8.38,3.78,0.0494
+audio_blank,fake,1687,97.39,2.19,0.0476
+audio_shift,real,1719,4.6,0.12,0.0014
+audio_shift,fake,1687,95.32,0.36,0.0037

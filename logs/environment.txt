@@ -1,0 +1,8 @@
+python 3.13.18
+torch 2.14.1+cu130
+torchvision 0.29.1+cu130
+scikit-learn 1.6.1
+opencv 4.14.0
+numpy 2.4.6
+Tesla T4, 15360 MiB, 580.82.07
+
